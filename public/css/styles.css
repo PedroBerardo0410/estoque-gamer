@@ -1,0 +1,272 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: #101014;
+    color: #f1f1f1;
+}
+
+.app {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* MENU LATERAL */
+
+.sidebar {
+    width: 250px;
+    background-color: #15151d;
+    border-right: 1px solid #2a2a35;
+    padding: 25px 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.brand {
+    font-size: 22px;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 35px;
+}
+
+.brand i {
+    color: #00ff88;
+    margin-right: 8px;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #cfcfcf;
+    padding: 12px 14px;
+    border-radius: 8px;
+    transition: .2s;
+}
+
+.menu a:hover {
+    background-color: #00ff88;
+    color: #101014;
+}
+
+.menu i {
+    margin-right: 8px;
+}
+
+.logout-box button {
+    width: 100%;
+    border: none;
+    background-color: transparent;
+    color: #ff6b6b;
+    padding: 12px;
+    text-align: left;
+}
+
+/* CONTEÚDO */
+
+.content {
+    flex: 1;
+    padding: 35px;
+}
+
+.page-title {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.page-subtitle {
+    color: #aaa;
+    margin-bottom: 30px;
+}
+
+.dashboard-card {
+    background-color: #1b1b25;
+    border: 1px solid #2a2a35;
+    border-radius: 12px;
+    padding: 20px;
+    height: 100%;
+}
+
+.dashboard-card h3 {
+    font-size: 16px;
+    color: #aaa;
+}
+
+.dashboard-card p {
+    font-size: 30px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.card-produto {
+    background-color: #1b1b25;
+    border: 1px solid #2a2a35;
+    border-radius: 12px;
+    overflow: hidden;
+    height: 100%;
+}
+
+.card-produto .img-box {
+    width: 100%;
+    height: 240px;
+    background-color: #f5f5f5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    overflow: hidden;
+    border-bottom: 1px solid #2a2a35;
+}
+
+.card-produto .img-box img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.card-produto .card-body {
+    padding: 18px;
+}
+
+.card-produto h5 {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.card-produto p {
+    color: #cfcfcf;
+    margin-bottom: 8px;
+}
+
+.badge-gamer {
+    background-color: #00ff88;
+    color: #101014;
+    font-weight: bold;
+}
+
+.preco {
+    color: #00ff88 !important;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.estoque-baixo {
+    color: #ff6b6b;
+    font-weight: bold;
+}
+
+.estoque-ok {
+    color: #00ff88;
+    font-weight: bold;
+}
+
+.btn-gamer {
+    background-color: #00ff88;
+    color: #101014;
+    border: none;
+    font-weight: bold;
+}
+
+.btn-gamer:hover {
+    background-color: #00cc6a;
+    color: #101014;
+}
+
+.btn-outline-gamer {
+    border: 1px solid #00ff88;
+    color: #00ff88;
+}
+
+.btn-outline-gamer:hover {
+    background-color: #00ff88;
+    color: #101014;
+}
+
+/* FORMULÁRIOS */
+
+.form-box {
+    background-color: #1b1b25;
+    border: 1px solid #2a2a35;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.form-label {
+    color: #ddd;
+}
+
+.form-control,
+.form-select {
+    background-color: #101014;
+    border: 1px solid #333;
+    color: #fff;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: #101014;
+    color: #fff;
+    border-color: #00ff88;
+    box-shadow: none;
+}
+
+/* TABELAS */
+
+.table-gamer {
+    background-color: #1b1b25;
+    color: #f1f1f1;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.table-gamer th {
+    background-color: #00ff88;
+    color: #101014;
+}
+
+.table-gamer td {
+    background-color: #1b1b25;
+    color: #f1f1f1;
+    border-color: #2a2a35;
+}
+
+.detalhe-img-box {
+    width: 100%;
+    height: 420px;
+    background-color: #f5f5f5;
+    border-radius: 12px;
+    border: 1px solid #2a2a35;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.detalhe-img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+/* RESPONSIVO */
+
+@media(max-width: 768px) {
+    .app {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .content {
+        padding: 20px;
+    }
+}
